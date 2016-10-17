@@ -16,5 +16,5 @@ cloud_ldap:
       object_forms:
         - <form for service object>
         - <will be show in services>
-
 ```
+example: [https://github.com/LenticularCloud/Cloud-Ldap-Admin/blob/master/app/config/cloud_services.yml](https://github.com/LenticularCloud/Cloud-Ldap-Admin/blob/master/app/config/cloud_services.yml)
