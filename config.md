@@ -9,7 +9,7 @@ cloud_ldap:
       - <form for user object>
       - <will be show in the profile>
   services:
-    git_gogs:
+    <service name>:
       enable: <true|false>
       default: <true|false> #default status of the service, enabled/disabled
       object_class: <service object>
